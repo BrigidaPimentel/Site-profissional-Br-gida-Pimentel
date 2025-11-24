@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brígida Pimentel - Gestão de Projetos com Acessibilidade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="js/progressbar.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/parallax.js/1.4.2/parallax.min.js"></script>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+</head>
+
+<body>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container" id="nav-container">
+            <nav class="navbar navbar-expand-lg fixed-top" aria-label="Menu principal de navegação">
+                <a href="#home" class="navbar-brand">
+                    <img id="logo" src="Imagem/Logo_Brígida.png" alt="Brígida Pimentel"> Brígida Pimentel
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-links">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbar-links">
+                    <div class="navbar-nav">
+                        <a class="nav-item nav-link" href="#home">Home</a>
+                        <a class="nav-item nav-link" href="#about-menu">Sobre mim</a>
+                        <a class="nav-item nav-link" href="#projetos-menu">Projetos</a>
+                        <a class="nav-item nav-link" href="#formacao-menu">Formação</a>
+                        <a class="nav-item nav-link" href="#contact-menu">Contato</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div id="home"></div>
+        <div id="skills-carousel" class="py-5" style="background-color: #FFF";>
+            <div class="container">
+
+                <div id="techCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center text-center">
+                                <div class="col-6">
+                                    <img src="Imagem/Phython.png" class="d-block w-50 mx-auto" alt="Ícone Python"
+                                        style="max-height: 150px; object-fit: contain;">
+                                </div>
+                                <div class="col-6">
+                                    <img src="Imagem/CSS.png" class="d-block w-50 mx-auto" alt="Ícone CSS"
+                                        style="max-height: 150px; object-fit: contain;">
+                                   
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row justify-content-center text-center">
+                                <div class="col-6">
+                                    <img src="Imagem/HTML.png" class="d-block w-50 mx-auto" alt="Ícone HTML"
+                                        style="max-height: 150px; object-fit: contain;">
+                                </div>
+                                <div class="col-6">
+                                    <img src="Imagem/PHP.png" class="d-block w-50 mx-auto" alt="Ícone PHP"
+                                        style="max-height: 150px; object-fit: contain;">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row justify-content-center text-center">
+                                <div class="col-6">
+                                    <img src="Imagem/JS.png" class="d-block w-50 mx-auto" alt="Ícone JavaScript"
+                                        style="max-height: 150px; object-fit: contain;">
+                                </div>
+                                <div class="col-6">
+                                    <img src="Imagem/MYSQL.png" class="d-block w-50 mx-auto" alt="Ícone SQL"
+                                        style="max-height: 150px; object-fit: contain;">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#techCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon bg-dark rounded" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#techCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon bg-dark rounded" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+        <div id="about-menu">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-md-6">
+                        <h3 class="about-title">Brígida Pimentel - Gestora de Projetos com Acessibilidade</h3>
+
+                        <p>Sou Brígida Pimentel, especialista em gestão de projetos com ênfase em acessibilidade.</p>
+                        <p>Acredito que inclusão não é uma etapa do projeto, mas um princípio essencial.</p>
+                        <p>Por isso, atuo na criação de soluções que respeitam as diversidades, ampliam oportunidades e
+                            melhoram a experiência do usuário.</p>
+                        <p>Minhas principais soft skills incluem comunicação empática, organização, adaptabilidade e
+                            resolução ágil de problemas.</p>
+                        <p>Tenho conhecimentos básicos em Inglês (A1) e Libras (A1), o que fortalece minha atuação em
+                            ambientes diversos.</p>
+                    </div>
+
+                    <div class="col-md-6 text-center">
+                        <img class="img-fluid" src="Imagem/BPF.jpeg" width="400"
+                            alt="Foto de Brígida Pimentel sorrindo, em pose profissional.">
+                    </div>
+
+                </div>
+            </div>
+            <div id="projetos-menu">
+                <div class="container">
+                    <h3 class="about-title text-center mb-5">Projetos</h3>
+
+                    <div class="row justify-content-center">
+
+                        <div class="col-md-4 service-box">
+                            <img src="Imagem/bandeiiii.jpg" class="service-img"
+                                alt="Foto de uma praça na Argentina ao pôr do sol. No centro, uma grande bandeira da Argentina tremula ao vento presa a um mastro alto. O céu está cheio de nuvens iluminadas pela luz dourada do sol. Pessoas caminham pela praça, que é cercada por prédios antigos e palmeiras, criando um cenário urbano e acolhedor.">
+                            <h4>Volta ao Mundo</h4>
+                            <p>Site informativo sobre a Argentina desenvolvido utilizando HTML e CSS durante a
+                                disciplina de Design
+                                Digital. O projeto apresenta navegação entre páginas, imagens temáticas, texto
+                                introdutório e
+                                elementos multimídia, como áudio. O objetivo do trabalho foi organizar o conteúdo sobre
+                                cultura,
+                                gastronomia, patrimônio e pontos turísticos do país, aplicando os fundamentos iniciais
+                                de
+                                estruturação de páginas e estilização básica.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/BrigidaPimentel/Site-Argentina.git" target="_blank">
+                                    <i class="fab fa-github"></i> Repositório
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-4 service-box">
+                            <img src="Imagem/INSCRIÇÃO hAE.png" class="service-img"
+                                alt="Formulário de Inscrição HAE preenchido pelo professor Paulo Jorge Lemos Silva, solicitando 12 horas-aula de Estágio Supervisionado.">
+                            <h4>Projeto Integrador I e II</h4>
+                            <p>Este projeto foi desenvolvido em grupo, utilizando PHP com o objetivo de facilitar o
+                                envio e a
+                                avaliação das Horas de Atividade Específica (HAE). O sistema permite que o professor
+                                preencha seu
+                                formulário, envie a documentação do projeto e acompanhe sua situação. Do outro lado, o
+                                coordenador
+                                acessa a plataforma, visualiza cada envio e pode aprovar ou devolver com comentários.
+                                Criado durante
+                                o Projeto Integrador I e II, o sistema organiza o fluxo entre professor e coordenação,
+                                tornando o
+                                processo mais claro, acessível e funcional.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/BrigidaPimentel/PI_2SEM_DSM.git" target="_blank">
+                                    <i class="fab fa-github"></i> Repositório
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-4 service-box">
+                            <img src="Imagem/Ecogarden.png" class="service-img"
+                                alt="Página inicial do site EcoGarden, destacando o slogan 'Cultive mais, desperdice menos, e listando três benefícios principais para a economia de água e combate à poluição.">
+                            <h4>Projeto Integrador III</h4>
+                            <p>Projeto desevolvido em grupo, sendo a criação de um sistema de Irrigação Inteligente voltado para hortas comunitárias.
+                                A solução
+                                está sendo construída utilizando JavaScript e React para criação da interface e
+                                gerenciamento dos
+                                dados. O projeto prevê, para o próximo semestre, a implementação de um protótipo físico
+                                com IoT,
+                                permitindo monitoramento em tempo real do solo e acionamento automático da irrigação. O
+                                objetivo é
+                                oferecer um sistema acessível, sustentável e eficiente para apoiar iniciativas agrícolas
+                                urbanas.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/BrigidaPimentel/EcoGarden.git" target="_blank">
+                                    <i class="fab fa-github"></i> Repositório
+                                </a>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div id="formacao-menu" class="container" style="padding: 60px 0;">
+                <h3 class="about-title text-center mb-5">Formação</h3>
+
+                <div class="row justify-content-center">
+
+                    <div class="col-md-10 mb-5">
+                        <h4 class="text-center mb-3 text-uppercase">Acadêmica</h4>
+
+                        <div class="card p-4 border-0 shadow-sm">
+                            <h5>Tecnólogo de Gestão de Recursos Humanos</h5>
+                            <p class="text-muted mb-1">Uniesi - Centro Universitário de Itapira "</p>
+                            <p class="small text-secondary">Concluído em 2021</p>
+                        </div>
+
+                        <div class="card p-4 border-0 shadow-sm">
+                            <h5>Tecnólogo em Desenvolvimento de Software Multiplataforma</h5>
+                            <p class="text-muted mb-1">Fatec Itapira - "Dr. Ogari de Castro Pacheco"</p>
+                            <p class="small text-secondary">Agosto/2024 - Presente (Previsão de Conclusão: Junho de
+                                2027)</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-10">
+                        <h4 class="text-center mb-3 text-uppercase">Cursos Complementares</h4>
+
+                        <ul class="list-group list-group-flush border-0 shadow-sm">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h5 class="mb-1">Introdução Java Script</h5>
+                                    <p class="mb-1 text-muted small">Plataforma: Udemy | Instrutor: Professor Paulo
+                                        Kunzel</p>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">2h</span>
+                            </li>
+
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h5 class="mb-1">Fundamentos Essenciais da Infraestrutura AWS</h5>
+                                    <p class="mb-1 text-muted small">Plataforma: DIO | Instituição: Santander</p>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">1h</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h5 class="mb-1">Introdução à AWS e ao Universo da Computação</h5>
+                                    <p class="mb-1 text-muted small">Plataforma: DIO | Instituição: Santander</p>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">1h</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+    </main>
+
+    <footer>
+        <div id="contact-menu">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="col-12 text-center mb-3">
+                        <h3 class="about-title">Entre em contato</h3>
+                    </div>
+
+                    <div class="row justify-content-center">
+
+                        <div class="col-md-4 text-center mb-3">
+                            <p style="font-size:18px; margin:0;">
+                                <a href="https://wa.me/5535999375284" target="_blank"
+                                    style="color:#0E1A3B; text-decoration:none;">
+                                    <i class="fa-brands fa-whatsapp"
+                                        style="color:#25D366; font-size:20px; margin-right:8px;"></i>
+                                    (35) 99937-5284
+                                </a>
+                            </p>
+                        </div>
+
+
+                        <div class="col-md-4 text-center mb-3">
+                            <p style="font-size:18px; margin:0; color:#0E1A3B;">
+                                <i class="fas fa-envelope" style="margin-right:8px;"></i>
+                                <a href="mailto:bripimentell@gmail.com" style="color:#0E1A3B; text-decoration:none;">
+                                    bripimentell@gmail.com
+                                </a>
+                            </p>
+                        </div>
+
+                        <div class="col-md-4 text-center mb-3">
+                            <p style="font-size:18px; margin:0; color:#0E1A3B;">
+                                <i class="fa-brands fa-linkedin"
+                                    style="color:#0A66C2; font-size:20px; margin-right:8px;"></i>
+                                <a href="https://www.linkedin.com/in/brígida-adrianne-oliveira-pimentel-9787251ab"
+                                    target="_blank" style="color:#0E1A3B; text-decoration:none;">
+                                    Brígida Pimentel
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6" id="msg-box"></div>
+
+                    <div class="col-12">
+                        <p class="text-center" style="font-size:18px; margin: 15px 0;">Vamos conversar? Deixe sua
+                            mensagem abaixo:</p>
+
+                        <form action="">
+                            <label for="Nome" class="visually-hidden">Nome</label>
+                            <input type="text" class="form-control" placeholder="Nome" name="nome" id="nome" required>
+                            <label for="email-contato" class="visually-hidden">Seu E-mail</label>
+                            <input type="email" class="form-control" placeholder="E-mail" name="email"
+                                id="email-contato" required>
+
+                            <label for="assunto-contato" class="visually-hidden">Assunto da Mensagem</label>
+                            <input type="text" class="form-control" placeholder="Assunto" name="subject"
+                                id="assunto-contato">
+
+                            <label for="mensagem-contato" class="visually-hidden">Conteúdo da Mensagem</label>
+                            <textarea class="form-control" rows="3" placeholder="Sua mensagem..." name="message"
+                                id="mensagem-contato" required></textarea>
+
+                            <input type="submit" class="main-btn" value="Enviar">
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div id="copy-area">
+            <div class="row">
+                <div class="col-md-12">
+                    <p>Desenvolvido por <a
+                            href="https://www.linkedin.com/in/brígida-adrianne-oliveira-pimentel-9787251ab"
+                            target="_blank">Brígida Pimentel</a> &copy;2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.querySelector("form");
+            const msgBox = document.getElementById("msg-box");
+
+            form.addEventListener("submit", function (event) {
+                event.preventDefault(); // impede o reload da página
+
+
+                msgBox.innerHTML = `
+                <div class="alert alert-success mt-3" role="alert">
+                    Sua mensagem foi enviada com sucesso!
+                </div>
+            `;
+
+                // limpa os campos
+                form.reset();
+            });
+        });
+    </script>
+
+</body>
+
+</html>

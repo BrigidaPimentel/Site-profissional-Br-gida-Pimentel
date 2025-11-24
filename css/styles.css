@@ -1,0 +1,190 @@
+/* Gerais */
+body{
+    font-family: 'Roboto',sans-serif;
+}
+.row{
+    margin: 0;
+}
+.container{
+    padding: 70px 0;
+}
+p,li{
+    color: #0E1A3B;
+    font-size: 14px;
+}
+
+/* Barra de navegação */
+header,.navbar{
+    background-color: #0E1A3B;
+}
+#nav-container{
+    padding-top: 0;
+    padding-bottom: 0;
+}
+#logo{
+    width: 75px;
+}
+.navbar-brand{
+    padding: 0;
+    color: #FFF;
+}
+.navbar-brand:hover{
+    color: #FFF;
+}
+#navbar-links a{
+    color: #FFF;
+}
+.navbar-expand-lg .navbar-nav .nav-link{
+    padding: 1rem .8rem;
+}
+.container-fluid{
+    padding: 0;
+}
+
+/* Botão principal */
+.main-btn{
+    background-color: #0E1A3B;
+    color: #FFF;
+    text-transform: uppercase;
+    width: 200px;
+    height: 60px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 3px solid transparent;
+    transition: .5s;
+}
+.main-btn:hover{
+    text-decoration: none;
+    color: #FFF;
+    background-color: transparent;
+    border-color: #0E1A3B;
+}
+
+/* SOBRE MIM */
+#about-area .row {
+    align-items: flex-start;
+}
+#about-area img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+#about-area h3 {
+    margin-bottom: 20px;
+}
+#about-area{
+    background-color:#F9F9F9;
+}
+.about-title{
+    font-size: 30px;
+    color: #0E1A3B;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* PROJETOS */
+#service-area {
+    background-color: #FFFFFF;
+    color: #0E1A3B;
+    padding: 60px 0;
+}
+
+.project-card {
+    background-color: #FFFFFF;
+    border: 2px solid #0E1A3B;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.project-card h4 {
+    color: #0E1A3B;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.project-card p {
+    color: #0E1A3B;
+    font-size: 16px;
+}
+
+.service-img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: contain; /* mantém a imagem inteira */
+    border-radius: 15px; /* arredonda */
+    display: block;
+    margin: 0 auto 15px;
+    padding: 5px;
+}
+
+main {
+    padding-top: 120px;
+}
+#contact-area{
+    text-align: center;
+}
+.contact-box{
+padding-bottom: 50px;
+margin-bottom: 50px; 
+border-bottom: 1px solid #0E1A3B;
+}
+.contact-box i{
+    color: #0E1A3B;
+    border: solid 1px #0E1A3B;
+    border-radius: 50px;
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.contact-box p{
+    font-size: 16px;
+}
+.contact-title{
+    font-weight: bold;
+    color: #0E1A3B;
+}
+#msg.box{
+    font-size: 22;
+}
+#contact-form input[type="text"], #contact-form input[type="email"], #contact-form textarea{
+    margin-bottom: 15px;
+    border-radius: 0;
+}
+#contact-form .main-btn{
+    width: 120px;
+    height: 50px;
+
+}
+#contact-form .main-btn:hover{
+   color: #0E1A3B; 
+}
+#copy-area{
+    background-color:#0E1A3B;
+}
+#copy-area .container{
+    padding: 10px 0;
+    text-align: center;
+}
+#copy-area .container p{
+    margin-bottom: 0;
+}
+#copy-area .container a{
+    font-weight: bold;
+    color: #FFF
+}
+#copy-area .container a:hover{
+    text-decoration: none;
+    color: #FFF;
+}
+#copy-area .col-md-12 p {
+    color: #FFF;
+    text-align: center;
+}
