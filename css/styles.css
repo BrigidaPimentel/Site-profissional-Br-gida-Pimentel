@@ -114,14 +114,14 @@ header,.navbar{
 
 .service-img {
     width: 100%;
-    max-width: 300px;
-    height: 200px;
-    object-fit: contain; /* mantém a imagem inteira */
-    border-radius: 15px; /* arredonda */
-    display: block;
-    margin: 0 auto 15px;
-    padding: 5px;
+    max-width: 380px;
+    height: auto;
+    aspect-ratio: 16/10;
+    object-fit: cover;
+    padding: 0;
 }
+
+
 
 main {
     padding-top: 120px;
@@ -188,3 +188,9 @@ border-bottom: 1px solid #0E1A3B;
     color: #FFF;
     text-align: center;
 }
+form .form-control {
+    margin-bottom: 15px; /* Espaço entre os campos */
+    padding: 12px;       /* Deixa mais confortável para digitar */
+    font-size: 16px;     /* Melhora a leitura */
+}
+
